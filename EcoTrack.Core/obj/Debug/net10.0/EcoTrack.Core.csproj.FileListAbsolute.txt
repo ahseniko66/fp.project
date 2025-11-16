@@ -1,0 +1,11 @@
+C:\Users\ahsen\OneDrive\Desktop\FFP\EcoTrack.Core\bin\Debug\net10.0\EcoTrack.Core.deps.json
+C:\Users\ahsen\OneDrive\Desktop\FFP\EcoTrack.Core\bin\Debug\net10.0\EcoTrack.Core.dll
+C:\Users\ahsen\OneDrive\Desktop\FFP\EcoTrack.Core\bin\Debug\net10.0\EcoTrack.Core.pdb
+C:\Users\ahsen\OneDrive\Desktop\FFP\EcoTrack.Core\obj\Debug\net10.0\EcoTrack.Core.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\ahsen\OneDrive\Desktop\FFP\EcoTrack.Core\obj\Debug\net10.0\EcoTrack.Core.AssemblyInfoInputs.cache
+C:\Users\ahsen\OneDrive\Desktop\FFP\EcoTrack.Core\obj\Debug\net10.0\EcoTrack.Core.AssemblyInfo.cs
+C:\Users\ahsen\OneDrive\Desktop\FFP\EcoTrack.Core\obj\Debug\net10.0\EcoTrack.Core.csproj.CoreCompileInputs.cache
+C:\Users\ahsen\OneDrive\Desktop\FFP\EcoTrack.Core\obj\Debug\net10.0\EcoTrack.Core.dll
+C:\Users\ahsen\OneDrive\Desktop\FFP\EcoTrack.Core\obj\Debug\net10.0\refint\EcoTrack.Core.dll
+C:\Users\ahsen\OneDrive\Desktop\FFP\EcoTrack.Core\obj\Debug\net10.0\EcoTrack.Core.pdb
+C:\Users\ahsen\OneDrive\Desktop\FFP\EcoTrack.Core\obj\Debug\net10.0\ref\EcoTrack.Core.dll
